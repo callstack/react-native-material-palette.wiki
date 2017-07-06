@@ -6,3 +6,4 @@
 
 ### 2017
 * [June 23](https://github.com/callstack-io/react-native-material-palette/wiki/23-June,-2017)
+* [July 6](https://github.com/callstack-io/react-native-material-palette/wiki/6-July,-2017)
